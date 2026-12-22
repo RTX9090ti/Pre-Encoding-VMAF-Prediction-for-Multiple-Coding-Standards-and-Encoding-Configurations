@@ -1,0 +1,1 @@
+Because the pretrained model was too large, I used a txt file instead when uploading to GitHub.
